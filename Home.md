@@ -1,7 +1,7 @@
 # Momentum Home Wiki
 
-* [Part 1](#Part-1)
-* [Part 2](#Part-2)
+* [Project Part 1: Teams](#Part-1)
+* [Project Part 2: Preparation](#Part-2)
 
 ## Part 1
 ### Team Members
