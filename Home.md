@@ -14,7 +14,7 @@
 |Boxiao1  | Hasagiiiiiii |
 
 ## Part 2
-* [Product Backlog]
+* [Product Backlog](https://github.com/CMPUT301F21T37/Momentum/wiki/Product-Backlog)
 * [User Interface Mockups]
 * [Storyboard Sequences]
 * [Object Oriented Analysis]
