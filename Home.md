@@ -1,5 +1,6 @@
 # Momentum Home Wiki
 
+* [Meeting Logs](https://github.com/CMPUT301F21T37/Momentum/wiki/Meeting-Logs)
 * [Project Part 1: Teams](#Part-1)
 * [Project Part 2: Preparation](#Part-2)
 
