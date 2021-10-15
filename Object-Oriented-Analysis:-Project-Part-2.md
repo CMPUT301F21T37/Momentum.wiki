@@ -1,5 +1,5 @@
 # The Object Oriented Analysis for Project Part 2
-
+![https://prnt.sc/1wamph1]()
 ## Assignees
 - [x] (ccid: alzafara)
 - [x] (ccid: rittwage)
