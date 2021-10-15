@@ -12,7 +12,7 @@
 - [x] Han Yan: (ccid: hyan3)
 
 ## Tools Used
-* The tools to create the mockup frames are found in the [User Interface Mockup for Project Part 2](https://github.com/CMPUT301F21T37/Momentum/wiki/User-Interface-Mockup:-Project-Part-2)
+* The tools used to create the mockup frames are found in the [User Interface Mockup for Project Part 2](https://github.com/CMPUT301F21T37/Momentum/wiki/User-Interface-Mockup:-Project-Part-2)
 * [Whimsical](https://whimsical.com/)
   * Used to create the storyboard sequences using their Mind Map feature
 
