@@ -8,4 +8,4 @@
 ## Tools Used
 * [Google Docs](http://docs.google.com/)
   * Used to create the CRC cards using tables
-Image 10-15-21 at 2.54 PM.JPG
+![](Image 10-15-21 at 2.54 PM.JPG)
