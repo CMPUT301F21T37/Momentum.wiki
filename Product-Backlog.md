@@ -1,30 +1,30 @@
 ### Habits
 | US ID | Description | Story Points | Risk Level | Progress | Project Part |
 | :----:| :---       | :----:       | :---:      |    :----:| :---:        | 
-| 01.01.01 | User can add a habit, giving it a brief title, reason, and date to start | 1 | LOW | In-progress | |
-| 01.01.02 | User can set up a plan for what days of the week their habit should regularly occur | 2 | MEDIUM | In-progress | |
-| 01.01.03 | User can view a given habit and its details | 1 | LOW | In-progress | |
-| 01.01.04 | User can edit the details of their habits | 2 | MEDIUM | In-progress | |
-| 01.01.05 | User can delete their habits | 1 | LOW | In-progress | |
-| 01.01.06 | User can enter the habit title up to 20 characters, and the habit reason to be up to 30 characters | 1 | LOW | In-progress | |
+| 01.01.01 | User can add a habit, giving it a brief title, reason, and date to start | 1 | LOW | In-progress | Part 3 |
+| 01.01.02 | User can set up a plan for what days of the week their habit should regularly occur | 2 | MEDIUM | In-progress | Part 3 |
+| 01.01.03 | User can view a given habit and its details | 1 | LOW | In-progress | Part 3 |
+| 01.01.04 | User can edit the details of their habits | 2 | MEDIUM | In-progress | Part 3 |
+| 01.01.05 | User can delete their habits | 1 | LOW | In-progress | Part 3|
+| 01.01.06 | User can enter the habit title up to 20 characters, and the habit reason to be up to 30 characters | 1 | LOW | In-progress | Part 3 |
 | 01.01.07 | User can see what habits they need to do on a given day | 4 | MEDIUM | In-progress | |
-| 01.01.08 | User can see a list of their habits | 1 | MEDIUM | In-progress | |
+| 01.01.08 | User can see a list of their habits | 1 | MEDIUM | In-progress | Part 3|
 | 01.01.09 | User can see a visual indicator to show how closely they are following each plan of their habits over time | 5 | HIGH | In-progress | |
 
 ### Habit Events
 | US ID | Description | Story Points | Risk Level | Progress | Project Part |
 | :----:| :---       | :----:       | :---:      |    :----:| :---:        | 
-| 02.01.01 | User can denote a habit event when they have done a habit as planned | 4 | MEDIUM | In-progress | |
-| 02.02.01 | User can enter an optional comment to their habit event of up to 20 characters long | 2 | LOW | In-progress | |
+| 02.01.01 | User can denote a habit event when they have done a habit as planned | 4 | MEDIUM | In-progress | Part 3 |
+| 02.02.01 | User can enter an optional comment to their habit event of up to 20 characters long | 2 | LOW | In-progress | Part 3 |
 | 02.03.01 | User can enter an optional photograph to their habit event to record what happened | 3 | MEDIUM | In-progress | |
-| 02.04.01 | User can view a given habit event and all its available details | 2 | LOW | In-progress | |
-| 02.05.01 | User can edit the details of their habit events | 2 | MEDIUM | In-progress | |
-| 02.06.01 | User can delete their habit events | 2 | LOW | In-progress | |
+| 02.04.01 | User can view a given habit event and all its available details | 2 | LOW | In-progress | Part 3|
+| 02.05.01 | User can edit the details of their habit events | 2 | MEDIUM | In-progress | Part 3 |
+| 02.06.01 | User can delete their habit events | 2 | LOW | In-progress | Part 3 |
 
 ### Profile
 | US ID | Description | Story Points | Risk Level | Progress | Project Part |
 | :----:| :---       | :----:       | :---:      |    :----:| :---:        | 
-| 03.01.01 | User can be uniquely identifiable in the system | 8 | HIGH | In-progress | |
+| 03.01.01 | User can be uniquely identifiable in the system | 8 | HIGH | In-progress | Part 3 |
 
 ### Habit Following and Sharing
 | US ID | Description | Story Points | Risk Level | Progress | Project Part |
