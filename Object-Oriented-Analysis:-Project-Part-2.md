@@ -1,6 +1,4 @@
 # The Object Oriented Analysis for Project Part 2
-![Habit Class](![](http://prntscr.com/1wamph1))
-
 
 ## Assignees
 - [x] (ccid: alzafara)
