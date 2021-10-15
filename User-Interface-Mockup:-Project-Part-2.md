@@ -17,7 +17,7 @@
 ## Tools Used
 * [Figma](https://www.figma.com/)
   * Used to create the mockup frames
-  * Google Pixel 2 XL is used as a dimension from the mockup frames
+  * Google Pixel 2 XL is used as a dimension for the mockup frames
 * [Canva](https://www.canva.com)
   * Used to create the logos on the frames
 * [Microsoft Excel](https://www.microsoft.com/en-us/microsoft-365/excel)
