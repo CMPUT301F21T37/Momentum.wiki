@@ -3,6 +3,7 @@
 * [September 30, 2021](#Meeting-1)
 * [October 07, 2021](#Meeting-2)
 * [October 12, 2021](#Meeting-3)
+* [October 19, 2021](#Meeting-4)
 
 ## Meeting 1
 ### Attendance: September 30, 2021
@@ -37,3 +38,14 @@
   * Product Backlog: Done as a team 
   * Mockups/Storyboards: Kaye and Han Yan
   * Object Oriented Analysis: Samuel, Mohammed, and Boxiao
+
+## Meeting 4
+### Attendance: October 19, 2021
+- [x] Kaye: (ccid: misay)
+- [x] Samuel: (ccid: rittwage)
+- [x] Mohammed: (ccid: alzafara)
+
+### Discussions:
+* Delegated user stories with 7 points / person
+* Everyone should use their own branches (never commit directly to main)
+* This week: hoping to get the layout and framework done
