@@ -4,6 +4,7 @@
 * [October 07, 2021](#Meeting-2)
 * [October 12, 2021](#Meeting-3)
 * [October 19, 2021](#Meeting-4)
+* [October 26, 2021](#Meeting-5)
 
 ## Meeting 1
 ### Attendance: September 30, 2021
