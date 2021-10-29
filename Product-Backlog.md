@@ -20,7 +20,7 @@ Total Story Points: 82
 | 02.01.01 | User can denote a habit event when they have done a habit as planned | 4 | MEDIUM | To do | Part 3 |
 | 02.02.01 | User can enter an optional comment to their habit event of up to 20 characters long | 2 | LOW | To do | Part 3 |
 | 02.03.01 | User can enter an optional photograph to their habit event to record what happened | 3 | MEDIUM | To do | |
-| 02.03.02 | User can enter an optional photograph to their habit event using the camera within the app | 9 | HARD | To do | |
+| 02.03.02 | User can enter an optional photograph to their habit event using the camera within the app | 9 | HIGH | To do | |
 | 02.04.01 | User can view a given habit event and all its available details | 2 | LOW | To do | Part 3|
 | 02.05.01 | User can edit the details of their habit events | 3 | MEDIUM | To do | Part 3 |
 | 02.06.01 | User can delete their habit events | 2 | LOW | To do | Part 3 |
