@@ -15,7 +15,7 @@
 |Boxiao1  | Hasagiiiiiii |
 
 ## Part 2
-* [Product Backlog](https://github.com/CMPUT301F21T37/Momentum/wiki/Product-Backlog)
+* [Product Backlog](https://github.com/CMPUT301F21T37/Momentum/wiki/Product-Backlog-Part-2)
 * [User Interface Mockups](https://github.com/CMPUT301F21T37/Momentum/wiki/User-Interface-Mockup:-Project-Part-2)
 * [Storyboard Sequences](https://github.com/CMPUT301F21T37/Momentum/wiki/Storyboard-Sequences:-Project-Part-2)
 * [Object Oriented Analysis](https://github.com/CMPUT301F21T37/Momentum/wiki/Object-Oriented-Analysis:-Project-Part-2)
