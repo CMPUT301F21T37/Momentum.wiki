@@ -5,6 +5,7 @@
 * [October 12, 2021](#Meeting-3)
 * [October 19, 2021](#Meeting-4)
 * [October 26, 2021](#Meeting-5)
+* [November 04, 2021](#Meeting-6)
 
 ## Meeting 1
 ### Attendance: September 30, 2021
@@ -65,3 +66,23 @@
   * **Mohammed**: Progress on the design of the sign in/sign up layouts. Will be working on authentication etc. next.
 * Make sure to merge main to personal branch for every successful pull request and solve merge conflicts
 * Videos of current progress is optional
+
+## Meeting 6
+### Attendance: November 04, 2021
+- [x] Kaye: (ccid: misay)
+- [x] Han Yan: (ccid: hyan3)
+- [x] Samuel: (ccid: rittwage)
+- [x] Mohammed: (ccid: alzafara)
+- [x] Boxiao: (ccid: Boxiao1)
+### Note:
+The meeting for November 02, 2021 was postponed to November 04, 2021 to accommodate scheduling availabilities.
+### Discussions:
+* Discussed current progress:
+  * **Kaye**: Finished all assigned user stories (01.07.01, 02.01.01, 02.02.01). Also did user stories 01.03.01 and 01.08.01. Also added some testing for most classes and documentation. Will try to help Boxiao with the rest of his user stories.
+  * **Han Yan**: Finishing up her assigned tasks with editing and deleting habit events.
+  * **Mohammed**: Finished the log in/sign in pages and worked on working base code for the settings fragment. Also added testing for his classes and documentation.
+  * **Samuel**: Finished on adding a user's habits. He will be working on testing and documentation next.
+  * **Boxiao**: Started on the swipe activity of a given habit, however, ran into issues with connecting to Firebase (it is blocked on his end). Will try to resolve as soon as possible.
+* Used the TA's suggestion to use a development branch for more efficient collaboration.
+* We will be working on Mockups, Storyboards, and UML diagrams after (make sure to address the TA feedback).
+* UML diagrams will be based on code.
