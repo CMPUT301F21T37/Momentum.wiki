@@ -1,4 +1,4 @@
-Total Story Points: 82
+Total Story Points: 106
 
 ### Habits
 | US ID | Description | Story Points | Risk Level | Progress | Project Part |
