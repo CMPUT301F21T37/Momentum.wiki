@@ -1,6 +1,7 @@
 * Total Story Points: 116
 * Total Story Points Completed: 50
 * 14/23 User Stories have been completed
+* Note: You can also check out the group's project board under Projects titled "Momentum Part 3"
 
 ### Habits
 | US ID | Description | Story Points | Risk Level | Progress | Project Part |
