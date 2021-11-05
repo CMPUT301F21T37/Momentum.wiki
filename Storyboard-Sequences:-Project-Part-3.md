@@ -1,6 +1,7 @@
 ## Menu
 * [Assignees](#Assignees)
 * [Tools Used](#tools-used)
+* [Note](#note)
 * [Profile: Sign in/Sign up](#profile-sign-insign-up)
 * [Habits](#Habits)
 * [Habit Events](#Habit-Events)
@@ -16,7 +17,9 @@
 * [Whimsical](https://whimsical.com/)
   * Used to create the storyboard sequences using their Mind Map feature
 
-## 
+## Note
+* The colours are a bit saturated due to transferring of files.
+
 ## Profile: Sign in/Sign up
 ![sign in sign up](https://user-images.githubusercontent.com/40973251/140575864-78458b77-3dd1-4acc-8eb7-85e94e36acae.png)
 
