@@ -1,4 +1,4 @@
-# The User Interface Mockup for Project Part 2
+# The User Interface Mockup for Project Part 3
 
 ## Menu
 * [Assignees](#Assignees)
