@@ -25,4 +25,4 @@
 * [Product Backlog](https://github.com/CMPUT301F21T37/Momentum/wiki/Product-Backlog-Part-3)
 * [User Interface Mockups](https://github.com/CMPUT301F21T37/Momentum/wiki/User-Interface-Mockup:-Project-Part-3)
 * [Storyboard Sequences](https://github.com/CMPUT301F21T37/Momentum/wiki/Storyboard-Sequences:-Project-Part-3)
-* [Object Oriented Analysis](https://github.com/CMPUT301F21T37/Momentum/wiki/Object-Oriented-Analysis:-Project-Part-3)
+* [Object Oriented Analysis](https://github.com/CMPUT301F21T37/Momentum/wiki/Object-Oriented-Analysis:-Part-3)
