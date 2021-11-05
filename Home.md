@@ -3,7 +3,7 @@
 * [Meeting Logs](https://github.com/CMPUT301F21T37/Momentum/wiki/Meeting-Logs)
 * [Project Part 1: Teams](#Part-1)
 * [Project Part 2: Preparation](#Part-2)
-* [Project Part 3: Halfway Checkpoint)(#Part-3)
+* [Project Part 3: Halfway Checkpoint](#Part-3)
 
 ## Part 1
 ### Team Members
