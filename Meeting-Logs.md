@@ -6,6 +6,7 @@
 * [October 19, 2021](#Meeting-4)
 * [October 26, 2021](#Meeting-5)
 * [November 04, 2021](#Meeting-6)
+* [November 09, 2021](#Meeting-7)
 
 ## Meeting 1
 ### Attendance: September 30, 2021
@@ -86,3 +87,13 @@ The meeting for November 02, 2021 was postponed to November 04, 2021 to accommod
 * Used the TA's suggestion to use a development branch for more efficient collaboration.
 * We will be working on Mockups, Storyboards, and UML diagrams after (make sure to address the TA feedback).
 * UML diagrams will be based on code.
+
+## Meeting 7
+### Attendance: November 09, 2021
+- [x] Kaye: (ccid: misay)
+- [x] Han Yan: (ccid: hyan3)
+- [x] Mohammed: (ccid: alzafara)
+
+### Discussions:
+* Discussed how to do the demo for project part 3. The group will be making a 5-minute video to be presented to the TA. What to demo is decided by the assigned tasks for project part 3. The video should be done by the next meeting.
+* Delegated the rest of the user stories. There are 9 user stories in total so for each member except one person, they should work on two user stories. For the other one, they should work on 1 user story and the UML diagram.
