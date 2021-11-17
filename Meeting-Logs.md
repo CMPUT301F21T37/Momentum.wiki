@@ -112,7 +112,7 @@ The meeting for November 02, 2021 was postponed to November 04, 2021 to accommod
   * **Kaye**: Started to research about how to do the planned visual indicator from the mockups. If solutions are not found, a new visual indicator will be used instead.
   * **Han Yan**: Started working on the photograph API and clarified a few questions.
   * **Mohammed**: Started with the map API.
-* Takeaway From Part 2:
+* Takeaway From Part 3:
   * Start earlier!
   * Be done much earlier. We also set up a deadline for the coding part of the project: Friday, November 26, 2021 for better organization.
   * Feel free to ask more questions on the group discord server.
