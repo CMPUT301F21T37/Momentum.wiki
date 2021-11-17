@@ -7,6 +7,7 @@
 * [October 26, 2021](#Meeting-5)
 * [November 04, 2021](#Meeting-6)
 * [November 09, 2021](#Meeting-7)
+* [November 16, 2021](#Meeting-8)
 
 ## Meeting 1
 ### Attendance: September 30, 2021
@@ -97,3 +98,21 @@ The meeting for November 02, 2021 was postponed to November 04, 2021 to accommod
 ### Discussions:
 * Discussed how to do the demo for project part 3. The group will be making a 5-minute video to be presented to the TA. What to demo is decided by the assigned tasks for project part 3. The video should be done by the next meeting.
 * Delegated the rest of the user stories. There are 9 user stories in total so for each member except one person, they should work on two user stories. For the other one, they should work on 1 user story and the UML diagram.
+
+## Meeting 8
+### Attendance: November 16, 2021
+- [x] Kaye: (ccid: misay)
+- [x] Han Yan: (ccid: hyan3)
+- [x] Mohammed: (ccid: alzafara)
+- [x] Boxiao: (ccid: Boxiao1)
+
+### Discussions:
+* Demo Video progress: Still need a couple more videos to finish the edited demo video. Will hopefully be given Wednesday night and done for Thursday's lab demo.
+* Discussed current progress:
+  * **Kaye**: Started to research about how to do the planned visual indicator from the mockups. If solutions are not found, a new visual indicator will be used instead.
+  * **Han Yan**: Started working on the photograph API and clarified a few questions.
+  * **Mohammed**: Started with the map API.
+* Takeaway From Part 2:
+  * Start earlier!
+  * Be done much earlier. We also set up a deadline for the coding part of the project: Friday, November 26, 2021 for better organization.
+  * Feel free to ask more questions on the group discord server.
