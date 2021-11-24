@@ -8,7 +8,7 @@
 * [November 04, 2021](#Meeting-6)
 * [November 09, 2021](#Meeting-7)
 * [November 16, 2021](#Meeting-8)
-* [November 24, 2021](#Meeting-9)
+* [November 23, 2021](#Meeting-9)
 
 ## Meeting 1
 ### Attendance: September 30, 2021
