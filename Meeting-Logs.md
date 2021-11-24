@@ -8,6 +8,7 @@
 * [November 04, 2021](#Meeting-6)
 * [November 09, 2021](#Meeting-7)
 * [November 16, 2021](#Meeting-8)
+* [November 24, 2021](#Meeting-9)
 
 ## Meeting 1
 ### Attendance: September 30, 2021
@@ -105,6 +106,7 @@ The meeting for November 02, 2021 was postponed to November 04, 2021 to accommod
 - [x] Han Yan: (ccid: hyan3)
 - [x] Mohammed: (ccid: alzafara)
 - [x] Boxiao: (ccid: Boxiao1)
+- Samuel is unavailable due to personal reasons.
 
 ### Discussions:
 * Demo Video progress: Still need a couple more videos to finish the edited demo video. Will hopefully be given Wednesday night and done for Thursday's lab demo.
@@ -116,3 +118,18 @@ The meeting for November 02, 2021 was postponed to November 04, 2021 to accommod
   * Start earlier!
   * Be done much earlier. We also set up a deadline for the coding part of the project: Friday, November 26, 2021 for better organization.
   * Feel free to ask more questions on the group discord server.
+
+## Meeting 9
+### Attendance: November 23, 2021
+- [x] Kaye: (ccid: misay)
+- [x] Samuel: (ccid: rittwage)
+- [x] Mohammed: (ccid: alzafara)
+- Han Yan is unavailable due to prior commitments.
+
+### Discussions:
+* Discussed current progress:
+  * **Kaye**: Almost done with both assigned user stories. For the manual reordering of habits, still need to update the order in the database when changing. For the visual indicator, still have to do the math to compute the percentage of habits done per month.
+  * **Samuel**: Have the frontend relatively done and is currently working on the codes for both user stories.
+  * **Mohammed**: Still working on the map API.
+* Must be done by Friday or at the latest, Saturday.
+* Will have another meeting this week to talk about the progress.
