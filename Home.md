@@ -4,6 +4,7 @@
 * [Project Part 1: Teams](#Part-1)
 * [Project Part 2: Preparation](#Part-2)
 * [Project Part 3: Halfway Checkpoint](#Part-3)
+* [Project Part 4: Finale](#Part-4)
 
 ## Part 1
 ### Team Members
@@ -25,10 +26,10 @@
 * [Product Backlog](https://github.com/CMPUT301F21T37/Momentum/wiki/Product-Backlog-Part-3)
 * [User Interface Mockups](https://github.com/CMPUT301F21T37/Momentum/wiki/User-Interface-Mockup:-Project-Part-3)
 * [Storyboard Sequences](https://github.com/CMPUT301F21T37/Momentum/wiki/Storyboard-Sequences:-Project-Part-3)
-* [Object Oriented Analysis](https://github.com/CMPUT301F21T37/Momentum/wiki/Object-Oriented-Analysis:-Part-3)
+* [Object Oriented Analysis](https://github.com/CMPUT301F21T37/Momentum/wiki/Object-Oriented-Analysis:-Project-Part-3)
 
 ## Part 4
 * [Product Backlog](https://github.com/CMPUT301F21T37/Momentum/wiki/Product-Backlog-Part-4)
 * [User Interface Mockups](https://github.com/CMPUT301F21T37/Momentum/wiki/User-Interface-Mockup:-Project-Part-4)
 * [Storyboard Sequences](https://github.com/CMPUT301F21T37/Momentum/wiki/Storyboard-Sequences:-Project-Part-4)
-* [Object Oriented Analysis](https://github.com/CMPUT301F21T37/Momentum/wiki/Object-Oriented-Analysis:-Part-4)
+* [Object Oriented Analysis](https://github.com/CMPUT301F21T37/Momentum/wiki/Object-Oriented-Analysis:-Project-Part-4)
