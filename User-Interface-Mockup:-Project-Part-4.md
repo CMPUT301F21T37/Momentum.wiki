@@ -3,7 +3,6 @@
 ## Menu
 * [Assignees](#Assignees)
 * [Tools Used](#tools-used)
-* [Notes](#notes)
 * [Profile: Sign in/Sign up](#profile-sign-insign-up)
 * [Habits](#Habits)
 * [Habit Events](#Habit-Events)
