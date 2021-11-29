@@ -1,6 +1,7 @@
 ## Menu
 * [Assignees](#Assignees)
 * [Tools Used](#tools-used)
+* [TA's Feedback](#TA-Feedback)
 * [Profile: Sign in/Sign up](#profile-sign-insign-up)
 * [Habits](#Habits)
 * [Habit Events](#Habit-Events)
@@ -14,6 +15,9 @@
 * The tools used to create the mockup frames are found in the [User Interface Mockup for Project Part 4](https://github.com/CMPUT301F21T37/Momentum/wiki/User-Interface-Mockup:-Project-Part-4)
 * [Whimsical](https://whimsical.com/)
   * Used to create the storyboard sequences using their Mind Map feature
+
+## TA Feedback
+We updated the storyboard sequences and mockups to match the updated project description (made sure to add all new user story points) and current state of the for project part 4.
 
 ## Profile: Sign in/Sign up
 ![sign in sign up](https://user-images.githubusercontent.com/40973251/143953450-1017cf1f-6207-4430-8f87-dc6f67b1a8c9.png)
