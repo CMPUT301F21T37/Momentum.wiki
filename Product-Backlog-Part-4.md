@@ -1,5 +1,5 @@
 * Total Story Points: 122
-* Total Story Points Completed: 22
+* Total Story Points Completed: 122
 * 23/23 User Stories have been completed
 
 ### Habits
