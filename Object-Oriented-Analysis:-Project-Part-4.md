@@ -1,5 +1,7 @@
 ## TA's Feedback
-Changed the format and notation for the UML. Made sure to match the UML with the rest of the code from project part 4. For example, Habits class is connected to more classes in other packages. DayHabits, Events, Following, and other classes are also connected to more. SettingsFragment is indeed used by MainActivity since the bottom navigation fragment is binded in Main. Also made sure to see separations to show object-oriented intention. Further, the UML also tries to show which activity or fragment started the other ones.
+Changed the format and notation for the UML. It is now using notations from PlantUML. Made sure to match the UML with the rest of the code from project part 4. For example, Habits class is connected to more classes in other packages. Habits class is no longer used in updated AddFragment since it directly adds to the database. DayHabits, Events, Following, and other classes are also connected to more. SettingsFragment is indeed used by MainActivity since the bottom navigation fragment is binded in Main. Also made sure to see separations to show object-oriented intention. Further, the UML also tries to show which activity or fragment started the other ones.
+
+From project part 2 crc cards, Habit class is indeed used as an instance of a habit. The calendarView is connected to the HomeFragment class. Overall, all the classes of the code are all connected in some way, as shown in the UML for project part 4.
 
 ### A Brief Overview
 Login Package:
