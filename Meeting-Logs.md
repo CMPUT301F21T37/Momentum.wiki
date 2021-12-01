@@ -141,7 +141,7 @@ The meeting for November 02, 2021 was postponed to November 04, 2021 to accommod
 - [x] Han Yan: (ccid: hyan3)
 
 ### Discussions:
-* Assigned roles for the presentation on Wednesday:
+* Assigned roles for the presentation on Thursday:
   * **Kaye**: Intro/Outro. Calendar and its functionalities then habits button with all functionalities.
   * **Han Yan**: Photograph and habit events button with all functionalities.
   * **Mohammed**: Log in/sign in. Settings. Location for habit events.
