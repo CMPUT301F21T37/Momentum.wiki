@@ -9,6 +9,7 @@
 * [November 09, 2021](#Meeting-7)
 * [November 16, 2021](#Meeting-8)
 * [November 23, 2021](#Meeting-9)
+* [November 30, 2021](#Meeting-10)
 
 ## Meeting 1
 ### Attendance: September 30, 2021
@@ -133,3 +134,16 @@ The meeting for November 02, 2021 was postponed to November 04, 2021 to accommod
   * **Mohammed**: Still working on the map API.
 * Must be done by Friday or at the latest, Saturday.
 * Will have another meeting this week to talk about the progress.
+
+## Meeting 10
+### Attendance: November 30, 2021
+- [x] Kaye: (ccid: misay)
+- [x] Han Yan: (ccid: hyan3)
+
+### Discussions:
+* Assigned roles for the presentation on Wednesday:
+  * **Kaye**: Intro/Outro. Calendar and its functionalities then habits button with all functionalities.
+  * **Han Yan**: Photograph and habit events button with all functionalities.
+  * **Mohammed**: Log in/sign in. Settings. Location for habit events.
+  * **Samuel**: Adding a habit and following functionalities.
+  * **Boxiao**: Sharing functionalities. His part will be done in a video format due to him being remote.
